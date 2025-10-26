@@ -1,0 +1,19 @@
+.top {
+  display: flex;
+  
+  
+  height: 700px;
+  background-color: white;
+}
+.firswrit {
+  flex: 1;
+  margin-bottom: 20px;
+  margin-left: 60px;
+  margin-top: 340px;
+}
+.toprigh {
+  flex: 1;
+  max-width: 400px;
+  margin-top: 180px;
+  margin-right: 100px;
+}
