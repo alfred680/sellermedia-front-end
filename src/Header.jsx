@@ -10,7 +10,14 @@ import MenuIcon from '@mui/icons-material/Menu';
 function Header() {
   return (
     <Box sx={{ flexGrow: 1 }}>
-      <AppBar position="static" sx={{ backgroundColor: 'white', color: 'black'}}>
+      <AppBar 
+        position="static" 
+        sx={{ 
+          background: 'linear-gradient(135deg, #0f2027, #203a43, #2c5364)',
+          color: 'white',
+          boxShadow: '0 4px 20px rgba(0,0,0,0.3)'
+        }}
+      >
         <Toolbar>
           <IconButton
             size="large"
@@ -21,13 +28,29 @@ function Header() {
           >
             <MenuIcon />
           </IconButton>
-          <Typography variant="h6" component="div" sx={{ flexGrow: 1 }}>
-           <b> SELLMEDIA</b>
+
+          <Typography 
+            variant="h6" 
+            component="div" 
+            sx={{ 
+              flexGrow: 1, 
+              fontWeight: 'bold', 
+              letterSpacing: 1 
+            }}
+          >
+            SELLMEDIA
           </Typography>
+
           <div>
-            <Button color="inherit"><b>Home</b></Button>
-            <Button sx={{ ml: 2 }} color="inherit"><b>About</b></Button>
-            <Button sx={{ ml: 2 }} color="inherit"><b>Contact</b></Button>
+            <Button sx={{ color: "white", fontWeight: "bold" }}>
+              Home
+            </Button>
+            <Button sx={{ ml: 2, color: "white", fontWeight: "bold" }}>
+              About
+            </Button>
+            <Button sx={{ ml: 2, color: "white", fontWeight: "bold" }}>
+              Contact
+            </Button>
           </div>
         </Toolbar>
       </AppBar>
